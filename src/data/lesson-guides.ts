@@ -779,4 +779,163 @@ export const GUIDES: Record<string, Guide> = {
       { label: "Safari: convert a web extension (Apple, $99 a year)", href: "https://developer.apple.com/documentation/safariservices/converting-a-web-extension-for-safari", kind: "Docs" },
     ],
   },
+  "digital-products-on-gumroad": {
+    videos: [
+      { id: "_PIgoZ2Momw", title: "Build & sell your first digital product with Claude (beginner step-by-step)", by: "AiPlora", mins: 5, about: "The exact thing we do in class: a printable budget planner made with Claude, from the idea prompt to the finished pages to a $5 listing on Gumroad. Her prompts are in the video description. Steps 3 to 9 of the tutorial." },
+      { id: "CGWdNbXLACo", title: "I'm begging you to sell PDFs made with Claude", by: "Mush Tuto", mins: 8, about: "Checks demand first, gives Claude a real brief (who, problem, pages, style), shows a 36-page planner, sets up a Gumroad product and payouts, then gets free traffic from Pinterest. Steps 3, 5, 9 and 12." },
+      { id: "XEUK3qOw2Cs", title: "How to sell PDF files online for free (Gumroad step by step)", by: "SmartAISideHustles", mins: 14, about: "Builds two real PDFs (a coloring book with ChatGPT and a checklist with Claude), compares which AI is better for which, then sets up Gumroad click by click, including the $0 price trick and testing it like a buyer. Steps 5 to 9." },
+    ],
+    tutorial: {
+      intro: "A digital product is a file people pay to download: a planner, a template, a study guide, a checklist. You make it once and sell it forever, with no stock and no shipping. Today you'll pick one idea, have Claude build the PDF, make a cover with ChatGPT and put it up for sale on Gumroad.",
+      steps: [
+        {
+          title: "Why a digital product",
+          body: [
+            "You make it once and sell it forever. There's nothing to restock and nothing to ship, so every extra sale costs you nothing.",
+            "AI does the hard part. Claude drafts the content and builds the PDF in minutes, and you edit it. No design skills needed.",
+            "The buyers are already there. Etsy and Gumroad have people searching for planners and templates every day, and listing is free, so a product that flops costs you an evening, not money. You can go from idea to live listing in one afternoon.",
+          ],
+        },
+        {
+          title: "See what people already buy",
+          body: [
+            "Digital planners (daily, weekly or budget pages to fill in on a tablet or print) sell for about $5 to $25. Notion templates (ready-made workspaces for habits, projects or study) sell for $5 to $50. Design templates for social posts, resumes and pitch decks go for $5 to $30.",
+            "Study guides (condensed notes and cheat sheets for one course or exam) sell for $5 to $20, and printables like checklists, trackers and wall art sell for $2 to $15.",
+            "These are typical prices on Etsy and Gumroad, and they change by niche. Search your idea on both sites to see what similar products cost and how many reviews they have.",
+          ],
+        },
+        {
+          title: "Pick one good idea",
+          body: [
+            "A good idea passes three checks: it solves one clear problem, people already search for it, and you can build it in one sitting.",
+            "Example: a monthly budget planner PDF for students and first-job earners, with income, fixed bills, a savings goal and a weekly spending tracker, sold for $8.",
+            "Other ideas to steal: a job application tracker, a weekly meal plan and grocery list, a resume and cover letter template pack, or a study guide for a class you aced. Write yours as one sentence: “A [product] for [who] that helps them [result].”",
+          ],
+          prompt: { tool: "Claude", text: "I want to sell my first digital product this week. I'm a [AGE]-year-old student who knows about [THINGS YOU'RE GOOD AT]. Give me 10 simple printable or PDF product ideas that people already search for on Etsy and Gumroad, who buys each one and a fair price. Then tell me which one is easiest to build in one sitting, and why." },
+        },
+        {
+          title: "Have these ready first",
+          body: [
+            "Before you open Claude, know three things: who the product is for, what price you plan to charge, and what goes inside it (sections or pages).",
+            "Open two tabs: Claude to build the PDF and ChatGPT to make the cover image. Make a free Gumroad account now too, so you're ready to upload.",
+          ],
+        },
+        {
+          title: "Build the content with Claude",
+          body: [
+            "Paste the build prompt into Claude, fill in who it's for, and ask for a finished PDF. Claude writes the text, lays out the pages and gives you a file to download.",
+            "Give Claude a real brief: who it's for, the problem it solves, how many pages, and the style (for example minimal, calm colors, print-ready). The more specific you are, the less it looks like every other AI product.",
+            "If Claude gives you a page preview instead of a file, ask it to add a “Save as PDF” button, or open it and print it to PDF from your browser.",
+          ],
+          prompt: { tool: "Claude", text: "Write the content for a one-page monthly budget planner for [AUDIENCE]. Include a title, sections for income, fixed bills, savings goal and a weekly spending tracker, plus 3 short money tips. Use plain language and clear headings, then export it as a finished one-page PDF." },
+        },
+        {
+          title: "Make it look good and check it",
+          body: [
+            "Change things in plain words: “make every page background white so it uses less ink,” “use a calm green and two clean fonts,” “add more lines to write on.” Ask for one change at a time.",
+            "Then check it like a buyer: read every word, fix any facts that are wrong, print one page and actually fill it in. If it's annoying to use, fix that before you sell it.",
+          ],
+          prompt: { tool: "Claude", text: "Here's what I want to change in my planner: [WHAT TO CHANGE]. Keep everything else the same and give me the updated PDF." },
+        },
+        {
+          title: "Make the cover with ChatGPT",
+          body: [
+            "The cover image is the first thing buyers see, so it does most of the selling. Ask ChatGPT for a clean mockup: your planner shown on a desk, a tablet or a clipboard.",
+            "Make the image square or 1280 by 720 so it fits Gumroad. Make 2 or 3 versions and pick the one that's clearest when it's tiny, the way people see it in search.",
+          ],
+          prompt: { tool: "ChatGPT", text: "Make a clean product mockup image of a printable [PRODUCT NAME] lying on a light wooden desk next to a pen and a coffee cup, top-down view, soft natural light, [COLOR] accents. Square image, no extra text except the title \"[TITLE]\" on the cover." },
+        },
+        {
+          title: "Sign up for Gumroad",
+          body: [
+            "Go to gumroad.com and make a free account. There's no monthly fee. Gumroad takes 10% + $0.50 of each direct sale, plus card processing of about 2.9% + $0.30. So on an $8 sale you keep about $5.70.",
+            "To get paid you add a bank account or PayPal under payout settings. If you're under 18, ask a parent to set up payouts with you.",
+          ],
+          tip: "Gumroad's fees can change. Check gumroad.com/pricing for the current numbers before you set your price.",
+        },
+        {
+          title: "Upload it, set a price and go live",
+          body: [
+            "In Gumroad, click New product, choose Digital product, give it a name and a price, then upload your PDF and your cover image.",
+            "Write the description: one sentence on who it's for, three bullet points on what they get, and what file they'll download. Claude can write it for you.",
+            "Click Publish, then open your product link in a private window and buy it yourself with a 100% discount code to test the whole thing like a buyer. Then share the link.",
+          ],
+          prompt: { tool: "Claude", text: "Write a Gumroad product description for my [PRODUCT NAME], a [WHAT IT IS] for [WHO IT'S FOR] that costs $[PRICE]. Give me a catchy title, a 2-sentence intro, 3 benefit bullet points and a line saying exactly what file they get. No made-up reviews or claims." },
+        },
+        {
+          title: "Other places to sell",
+          body: [
+            "Etsy: open a shop and list your file as a digital download. Lots of buyers search there, but each listing has a small fee.",
+            "Payhip or Ko-fi: both have free plans for selling downloads, and you can set up a store page in minutes.",
+            "DM + PayPal: post about it on Instagram or TikTok. Buyers message you, pay by PayPal and you send them the file. No platform at all.",
+          ],
+          tip: "Some marketplaces have rules about AI-made products. Read the current rules before you list, and say it was made with AI if they ask.",
+        },
+        {
+          title: "Ways a digital product earns",
+          body: [
+            "Buyers pay: tiered pricing (a basic pack and a premium bundle at different prices) or a one-time unlock (a free preview, then one payment for the full version).",
+            "Someone else pays: an affiliate commission when you recommend a tool inside your product and someone signs up, a brand that pays to be featured, or a business that pays you for a custom version made just for them.",
+            "Nobody pays yet: a free lead magnet, a free sample that grows your email list so you can sell to those people later. On Gumroad, set the price to $0+ so people can download it free or pay what they want.",
+          ],
+        },
+        {
+          title: "Get your first buyers",
+          body: [
+            "Nail the listing: a clear title, a strong cover and three benefit bullets. Then give it free to a few people and ask for honest reviews, because the first reviews matter most.",
+            "Post short clips on Instagram and TikTok, and make Pinterest pins that link to your page (Pinterest is where people search for planners and printables). Share it in the Discords, subreddits and group chats your buyers already use.",
+            "Turn on Gumroad affiliates so others can share your link for a cut of each sale, and keep shipping updates and bundles to bring buyers back.",
+          ],
+          prompt: { tool: "Claude", text: "Write 5 short posts to promote my [PRODUCT NAME] ($[PRICE], for [WHO]): one TikTok or Reel script under 30 seconds, one Instagram caption, one Pinterest pin title and description, and two casual messages I can send to friends or post in a Discord. Here's the link: [GUMROAD LINK]. No fake reviews or made-up results." },
+        },
+        {
+          title: "Share it with 20 people, get one sale",
+          body: [
+            "The goal this week: share your product with 20 people and get one sale. Post the link in the AIBA Discord too, so the club can give you feedback.",
+            "Every person who says no tells you something: the price, the cover, or the idea itself. Change one thing and share it again.",
+          ],
+          tip: "This week: pick one idea, sign up for Gumroad, build it with Claude (PDF) and ChatGPT (cover), then publish it and share the link in Discord.",
+        },
+      ],
+    },
+    kit: [
+      {
+        name: "Claude", icon: "anthropic", href: "https://claude.ai", role: "Finds the idea, writes the content, builds the finished PDF and writes your listing and posts.",
+        prompts: [
+          { title: "Find an idea", step: 3, when: "At the start, if you don't have an idea yet. Turn on web search so it can check what sells.", text: "I want to sell my first digital product this week. I'm a [AGE]-year-old student who knows about [THINGS YOU'RE GOOD AT]. Give me 10 simple printable or PDF product ideas that people already search for on Etsy and Gumroad, who buys each one and a fair price. Then tell me which one is easiest to build in one sitting, and why." },
+          { title: "Check the idea before you build", step: 3, when: "Once you have one idea, before building anything.", text: "I want to sell a [PRODUCT] for [WHO] at $[PRICE]. Search Etsy and Gumroad for similar products. Tell me what they charge, what buyers praise and complain about in reviews, and one thing I could do better so mine stands out." },
+          { title: "Plan the pages", step: 4, when: "Before the build prompt, for anything longer than one page.", text: "Plan a [NUMBER]-page [PRODUCT] for [WHO]. List every page and what goes on it, pick a calm color palette and two clean fonts, and keep it simple enough to print at home." },
+          { title: "The build prompt (class demo)", step: 5, when: "The one we use in class. Paste it, fill in the audience, and download the PDF it gives you.", text: "Write the content for a one-page monthly budget planner for [AUDIENCE]. Include a title, sections for income, fixed bills, savings goal and a weekly spending tracker, plus 3 short money tips. Use plain language and clear headings, then export it as a finished one-page PDF." },
+          { title: "Build any product", step: 5, when: "For your own idea instead of the budget planner.", text: "Build a [NUMBER]-page [PRODUCT] for [WHO] that helps them [RESULT]. Pages: [LIST OF PAGES]. Style: [STYLE, E.G. MINIMAL, CALM GREEN, PRINT-READY]. Write all the content in plain language, lay it out cleanly with US Letter pages, and give me the finished PDF to download." },
+          { title: "Change one thing", step: 6, when: "After you look at the PDF and want something different.", text: "Here's what I want to change in my planner: [WHAT TO CHANGE]. Keep everything else the same and give me the updated PDF." },
+          { title: "Make a premium version", step: 11, when: "After the basic one is done, if you want tiered pricing.", text: "I'm selling a basic [PRODUCT] for $[PRICE]. Suggest 3 extra pages or bonuses that would make a premium version worth $[HIGHER PRICE], then build those pages to match the same style and give me the premium PDF." },
+          { title: "Write the Gumroad listing", step: 9, when: "Right before you publish.", text: "Write a Gumroad product description for my [PRODUCT NAME], a [WHAT IT IS] for [WHO IT'S FOR] that costs $[PRICE]. Give me a catchy title, a 2-sentence intro, 3 benefit bullet points and a line saying exactly what file they get. No made-up reviews or claims." },
+          { title: "Write promo posts", step: 12, when: "After it's live and you have the link.", text: "Write 5 short posts to promote my [PRODUCT NAME] ($[PRICE], for [WHO]): one TikTok or Reel script under 30 seconds, one Instagram caption, one Pinterest pin title and description, and two casual messages I can send to friends or post in a Discord. Here's the link: [GUMROAD LINK]. No fake reviews or made-up results." },
+          { title: "Ask for a review", step: 12, when: "After you give it free to a few people.", text: "Write a short, friendly message to someone I gave my [PRODUCT NAME] to for free. Ask them to try it this week and leave an honest review on Gumroad, and to tell me one thing they'd change. Under 50 words." },
+        ],
+      },
+      {
+        name: "ChatGPT", icon: "openai", href: "https://chatgpt.com", role: "Makes the cover image, mockups and any illustrations inside the product.",
+        prompts: [
+          { title: "Cover mockup", step: 7, when: "When the PDF is done and you need the image buyers see first.", text: "Make a clean product mockup image of a printable [PRODUCT NAME] lying on a light wooden desk next to a pen and a coffee cup, top-down view, soft natural light, [COLOR] accents. Square image, no extra text except the title \"[TITLE]\" on the cover." },
+          { title: "Tablet mockup", step: 7, when: "For digital planners people use on an iPad.", text: "Make a product image of a digital [PRODUCT NAME] open on a tablet with a stylus next to it, on a clean desk, bright and modern, [COLOR] accents. Wide 16:9 image. Show the planner pages clearly on the screen." },
+          { title: "Illustrations for the pages", step: 6, when: "If your product needs pictures, like a coloring book or a kids' worksheet.", text: "Make a simple black-and-white line drawing of [SUBJECT] for a printable [PRODUCT], thick clean outlines, no shading, white background, easy for [AGE GROUP] to color." },
+          { title: "Pinterest pin image", step: 12, when: "When you start promoting it.", text: "Make a tall 2:3 Pinterest pin image for my [PRODUCT NAME]: a mockup of the product at the top and big readable text \"[SHORT HEADLINE]\" at the bottom, clean and bright, [COLOR] accents." },
+        ],
+      },
+      { name: "Gumroad", icon: "gumroad", href: "https://gumroad.com", role: "Where you sell it. Upload the PDF, set a price and share your product link.", note: "Free to list. 10% + $0.50 per sale, plus card fees. Under 18? Set up payouts with a parent." },
+      { name: "Etsy", icon: "etsy", href: "https://www.etsy.com/sell", role: "A big marketplace where people already search for planners and printables. List your file as a digital download.", note: "Small fee for each listing. Read Etsy's rules on AI-made items." },
+      { name: "Payhip", icon: "payhip", href: "https://payhip.com", role: "A free alternative to Gumroad for selling downloads, with your own store page.", note: "Free plan available." },
+      { name: "Ko-fi", icon: "kofi", href: "https://ko-fi.com", role: "Another free way to sell downloads, plus tips from fans.", note: "Free plan available." },
+      { name: "Pinterest", icon: "pinterest", href: "https://www.pinterest.com", role: "Free traffic. People search Pinterest for planners and printables, and pins can link straight to your product." },
+    ],
+    links: [
+      ...slides("18izF934vldJWVRBZnOhIELrq5blBE3oYlxflfGxdZCA", "1a_NQpZstQsvT2evW7SePkzw7zPK6aoQOC04rFM1jtCI", 7),
+      { label: "Sign up for Gumroad (free)", href: "https://gumroad.com", kind: "Store" },
+      { label: "Gumroad fees", href: "https://gumroad.com/pricing", kind: "Docs" },
+      { label: "Sell on Etsy", href: "https://www.etsy.com/sell", kind: "Store" },
+      { label: "Payhip (free plan)", href: "https://payhip.com", kind: "Store" },
+      { label: "Ko-fi (free plan)", href: "https://ko-fi.com", kind: "Store" },
+    ],
+  },
 };
